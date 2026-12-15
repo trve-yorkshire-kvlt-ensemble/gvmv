@@ -1,14 +1,20 @@
 [gd_scene format=3 uid="uid://b5eg120ns2t7k"]
 
+[ext_resource type="Texture2D" uid="uid://d0ob1g405o6sc" path="res://assets/candle_magick/sprites/fire_candle.png" id="1_siu2j"]
+
 [node name="CandleItemButton" type="TextureButton" unique_id=1350102927]
 custom_minimum_size = Vector2(64, 64)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -555.0
+offset_bottom = -278.0
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=765619002]
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 64.0
+offset_bottom = 64.0
+texture = ExtResource("1_siu2j")

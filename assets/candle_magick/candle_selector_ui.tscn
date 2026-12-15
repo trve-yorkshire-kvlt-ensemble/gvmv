@@ -37,3 +37,13 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 columns = 3
+
+[node name="RemoveCandle" type="Button" parent="." unique_id=972478907]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 384.0
+offset_right = 162.0
+offset_bottom = 415.0
+text = "RVMVVV CVNDLV"
+
+[connection signal="pressed" from="RemoveCandle" to="." method="_on_remove_candle_pressed"]
